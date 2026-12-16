@@ -7,3 +7,6 @@
 
 sourcemap.json
 /sourcemap.json
+
+# Real asset IDs + redeem codes (NEVER commit)
+AssetConfig.luau
