@@ -58,4 +58,4 @@ This program is open to all, and you can use it. If you find any bug or mistake,
 
 ---
 
-Thank you
+Thank you.
