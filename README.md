@@ -46,7 +46,13 @@ Then connect from the Rojo plugin in Studio. The real AssetConfig.luau is gitign
 
 ## Team
 
-Built with INA_1940s & the BichhuGang team: Pro2021Gaming, Erex, Earthian, PhonixDash, RationGlue.
+Built with INA_1940s & the BichhuGang team:
+- **Pro2021Gaming** (me) - Scripts & systems
+- **PhonixDash** - Manager
+- **RationGlue** - 3D model creator
+- **Earthian** - Assets & Community Manager
+- **Erex** - GFX, animation, character physics
+
 
 This program is open to all, and you can use it. If you find any bug or mistake, please tell me or contact me.
 
