@@ -18,6 +18,10 @@ A WWII-era historical roleplay game I am building with a small team (BichhuGang)
 - If a player's data fails to load, the system refuses to save for them - so a DataStore outage can't wipe anyone's progress
 - Codes have a per-player cooldown to stop brute-forcing
 
+## ! WARNING !
+ 
+   **The code dosent contain actual game asset IDs and no item models and asset to protect devolopment and game asset privacy. Devolopers are requested to Use it with their own items and Asset ID .**
+
 ## Project structure
 
 ```

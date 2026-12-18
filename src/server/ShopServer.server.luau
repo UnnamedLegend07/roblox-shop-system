@@ -15,7 +15,7 @@ local redeemResultRemote = Remotes.RedeemResult
 
 local REDEEM_COOLDOWN = AssetConfig.Earnings.RedeemCooldown or 2
 
--- Build a name -> price lookup from the shared config
+-- Price Config --
 local ITEMS = {}
 for _, item in ipairs(AssetConfig.Items) do
 	ITEMS[item.Name] = item.Price

@@ -10,7 +10,7 @@ local Remotes = require(script.Parent:WaitForChild("Remotes"))
 local equipUniformRemote = Remotes.EquipUniform
 local equipAccessoryRemote = Remotes.EquipAccessory
 
--- Build a name -> uniform lookup
+-- UNIFORMS CONFIG: --
 local UNIFORMS = {}
 for _, uniform in ipairs(AssetConfig.Uniforms) do
 	UNIFORMS[uniform.Name] = uniform

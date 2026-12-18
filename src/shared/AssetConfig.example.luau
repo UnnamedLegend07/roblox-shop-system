@@ -1,15 +1,14 @@
---!strict
--- AssetConfig (EXAMPLE - safe to commit)
--- The real AssetConfig.luau is gitignored: it holds real asset IDs and codes.
--- Copy this file, rename to AssetConfig.luau, fill in real values.
-
+-- !Important : 
+-- This is an example config file. The real one is gitignored and should not be committed.
+-- Pls copy and rename to AssetConfig.luau and fill in the real values for your game.
 local AssetConfig = {}
 
 -- Money earned per interval
 AssetConfig.Earnings = {
-	EarnAmount = 5,
+	EarnAmount = 5,  -- amount of money earned per interval
 	EarnInterval = 60, -- seconds
-	AutosaveInterval = 120, -- seconds
+	AutosaveInterval = 120, -- seconds (Change it to a lower value for testing)
+	RedeemCooldown = 2, -- seconds
 }
 
 AssetConfig.Animations = {
