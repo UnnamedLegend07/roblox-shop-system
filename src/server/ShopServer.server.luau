@@ -13,7 +13,7 @@ local buyResultRemote = Remotes.BuyResult
 local redeemCodeRemote = Remotes.RedeemCode
 local redeemResultRemote = Remotes.RedeemResult
 
-local REDEEM_COOLDOWN = AssetConfig.RedeemCooldown or 2
+local REDEEM_COOLDOWN = AssetConfig.Earnings.RedeemCooldown or 2
 
 -- Build a name -> price lookup from the shared config
 local ITEMS = {}
