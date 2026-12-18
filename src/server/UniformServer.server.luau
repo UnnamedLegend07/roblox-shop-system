@@ -29,7 +29,7 @@ equipUniformRemote.OnServerEvent:Connect(function(player, uniformName)
 	local uniform = UNIFORMS[uniformName]
 	if not uniform then return end
 
-local character, humanoid = getAliveCharacter(player)
+local character = getAliveCharacter(player)
 if not character then return end
 
 local shirt = character:FindFirstChildOfClass("Shirt")
